@@ -8,6 +8,7 @@ Centralized vendor datasheets, register manuals, board schematics, pin maps, and
 * **Shared Firmware Core & Authored Hardware Specs:** [`Field_Instrument_Core`](https://github.com/rguilmet/field-instrument-core) (`e220-reference.md`, `fic_companion_protocol.md`, shared BSP/drivers/math)
 * **RTK GNSS Survey Rover (`3.5B`):** [`RTK_Rover`](https://github.com/rguilmet/RTK-Rover)
 * **Spatial Magnetic Gradiometer (`3.49 v3`):** [`Magnetic_Field_Scanner`](https://github.com/rguilmet/Magnetic-Field-Scanner) *(adjust link if local/private)*
+* **Differential Pressure & Light Meter (`2.8B`):** [`Differential_Pressure_Meter`](https://github.com/rguilmet/differential-pressure-meter)
 
 ---
 
@@ -18,8 +19,10 @@ Centralized vendor datasheets, register manuals, board schematics, pin maps, and
 | **[`ESP32-S3`](datasheets/ESP32-S3)** | `2` | Espressif ESP32-S3 Datasheet & Technical Reference Manual (`TRM`) |
 | **[`Waveshare-ESP32-S3-Touch-LCD-3.5B`](datasheets/Waveshare-ESP32-S3-Touch-LCD-3.5B)** | `6` | Waveshare 3.5B carrier docs, Arduino/ESP-IDF guides & FAQ |
 | **[`Waveshare-ESP32-S3-Touch-LCD-3.49-v2`](datasheets/Waveshare-ESP32-S3-Touch-LCD-3.49-v2)** | `5` | Waveshare 3.49 schematic, specifications & GPIO pin mappings |
+| **[`Waveshare-ESP32-S3-Touch-LCD-2.8B`](datasheets/Waveshare-ESP32-S3-Touch-LCD-2.8B)** | `1` | Waveshare 2.8B official carrier board schematic (`ST7701S` RGB, `GT911`, `TCA9554`, `ETA6098`) |
 | **[`AXS15231B`](datasheets/AXS15231B)** | `1` | QSPI display & capacitive touch controller datasheet (`V0.5`) |
 | **[`ST7701S`](datasheets/ST7701S)** | `1` | ST7701S LCD controller specification (`V1.4`) |
+| **[`GT911`](datasheets/GT911)** | `1` | Goodix GT911 5-point capacitive touch controller datasheet (`EN`, onboard 2.8B) |
 | **[`AXP2101`](datasheets/AXP2101)** | `1` | X-Powers PMIC / LiPo charger datasheet (`V1.0`) |
 | **[`PCF85063`](datasheets/PCF85063)** | `2` | NXP PCF85063 / PCF85063A RTC datasheets *(covers pin/register-compatible `PCT85063`)* |
 | **[`TCA9554`](datasheets/TCA9554)** | `1` | TI 8-bit I2C I/O expander datasheet |
@@ -32,6 +35,9 @@ Centralized vendor datasheets, register manuals, board schematics, pin maps, and
 | **[`RM3100`](datasheets/RM3100)** | `5` | PNI RM3100 magneto-inductive sensor datasheet, user manual & breakout guides |
 | **[`Unicore`](datasheets/Unicore)** | `3` | Unicore UM982 User Manual & N4 Reference Commands Manuals (`R1.6`, `R1.13`) |
 | **[`EByte E220`](datasheets/EByte%20E220)** | `3` | Ebyte E220-900T30S / T22D / general user manuals *(see Core `e220-reference.md` for silicon errata)* |
+| **[`SDP810`](datasheets/SDP810)** | `7` | Sensirion SDP8xx digital differential pressure datasheet, cap datasheet, handling & DP app notes |
+| **[`VEML7700`](datasheets/VEML7700)** | `2` | Vishay VEML7700 16-bit ambient light sensor datasheet & application design guide |
+| **[`AS7341`](datasheets/AS7341)** | `4` | ams OSRAM AS7341 11-channel spectral sensor datasheet, app note, opto-mechanics & quick-start guide |
 
 ---
 
@@ -44,6 +50,8 @@ Centralized vendor datasheets, register manuals, board schematics, pin maps, and
 | **[`GNSS_Research`](articles/GNSS_Research)** | `1` | GNSS research preprint (`2609.28933v1.pdf`) |
 | **[`RM3100`](articles/RM3100)** | `5` | Peer-reviewed RM3100 characterization, SEE radiation testing & magnetometer design papers |
 | **[`Magnetic_Locators`](articles/Magnetic_Locators)** | `1` | Schonstedt `GA-72Cd` magnetic locator operator manual reference |
+| **[`Differential_Pressure`](articles/Differential_Pressure)** | `1` | Sensirion technical article on gas flow bypass differential pressure sensing |
+| **[`Optical_Spectral`](articles/Optical_Spectral)** | `1` | ams OSRAM spectral sensor calibration methods application note (`AN001038`) |
 
 ---
 
